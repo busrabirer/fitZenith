@@ -11,10 +11,10 @@ export default function SubscriptionPage() {
       <div className="text-center">
         <div className="inline-flex items-center gap-4 mb-4">
           <Crown className="w-10 h-10 text-primary" />
-          <h1 className="text-4xl font-bold font-headline">Unlock Your Full Potential</h1>
+          <h1 className="text-4xl font-bold font-headline">Tüm Potansiyelinizi Açığa Çıkarın</h1>
         </div>
         <p className="text-lg text-muted-foreground mb-8 max-w-3xl mx-auto">
-          Choose a plan that fits your journey. Get unlimited access to AI-powered meal and workout plans, advanced progress tracking, and premium support to reach your zenith.
+          Yolculuğunuza uygun bir plan seçin. Yapay zeka destekli yemek ve antrenman planlarına, gelişmiş ilerleme takibine ve zirveye ulaşmanız için premium desteğe sınırsız erişim elde edin.
         </p>
       </div>
 

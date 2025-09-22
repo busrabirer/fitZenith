@@ -23,25 +23,25 @@ type Plan = 'monthly' | 'yearly' | null;
 const plans = [
   {
     id: 'monthly',
-    name: 'Monthly',
-    price: '$19.99',
-    period: '/month',
+    name: 'Aylık',
+    price: '₺299.99',
+    period: '/ay',
     features: [
-      'Unlimited AI Plan Generation',
-      'Advanced Progress Tracking',
-      'Email Support',
+      'Sınırsız Yapay Zeka Planı Oluşturma',
+      'Gelişmiş İlerleme Takibi',
+      'E-posta Desteği',
     ],
   },
   {
     id: 'yearly',
-    name: 'Yearly',
-    price: '$199.99',
-    period: '/year',
+    name: 'Yıllık',
+    price: '₺2999.99',
+    period: '/yıl',
     features: [
-      'Unlimited AI Plan Generation',
-      'Advanced Progress Tracking',
-      'Priority Email Support',
-      'Early Access to New Features',
+      'Sınırsız Yapay Zeka Planı Oluşturma',
+      'Gelişmiş İlerleme Takibi',
+      'Öncelikli E-posta Desteği',
+      'Yeni Özelliklere Erken Erişim',
     ],
     popular: true,
   },
@@ -66,8 +66,8 @@ export function SubscriptionPlans() {
       setCurrentPlan(selectedPlan);
       localStorage.setItem('fitzenith-subscription', selectedPlan);
       toast({
-        title: 'Subscription Confirmed!',
-        description: `You are now subscribed to the ${selectedPlan} plan.`,
+        title: 'Abonelik Onaylandı!',
+        description: `${selectedPlan === 'monthly' ? 'Aylık' : 'Yıllık'} plana abone oldunuz.`,
       });
     }
   };
@@ -76,13 +76,13 @@ export function SubscriptionPlans() {
     setCurrentPlan(null);
     localStorage.removeItem('fitzenith-subscription');
     toast({
-      title: 'Subscription Cancelled',
-      description: 'Your subscription has been successfully cancelled.',
+      title: 'Abonelik İptal Edildi',
+      description: 'Aboneliğiniz başarıyla iptal edildi.',
     });
   };
 
   if (!isClient) {
-    return null; // or a loading spinner
+    return null;
   }
 
   return (
@@ -90,27 +90,27 @@ export function SubscriptionPlans() {
       {currentPlan ? (
         <Card>
           <CardHeader>
-            <CardTitle>Your Current Plan</CardTitle>
-            <CardDescription>You are subscribed to the {currentPlan} plan. Thank you for being a member!</CardDescription>
+            <CardTitle>Mevcut Planınız</CardTitle>
+            <CardDescription>{currentPlan === 'monthly' ? 'Aylık' : 'Yıllık'} plana abonesiniz. Üye olduğunuz için teşekkür ederiz!</CardDescription>
           </CardHeader>
           <CardContent>
-            <p>Manage your subscription below.</p>
+            <p>Aboneliğinizi aşağıdan yönetebilirsiniz.</p>
           </CardContent>
           <CardFooter>
             <AlertDialog>
                 <AlertDialogTrigger asChild>
-                    <Button variant="destructive">Cancel Subscription</Button>
+                    <Button variant="destructive">Aboneliği İptal Et</Button>
                 </AlertDialogTrigger>
                 <AlertDialogContent>
                     <AlertDialogHeader>
-                    <AlertDialogTitle>Are you absolutely sure?</AlertDialogTitle>
+                    <AlertDialogTitle>Emin misiniz?</AlertDialogTitle>
                     <AlertDialogDescription>
-                        This will cancel your current subscription. You will lose access to premium features at the end of your billing cycle.
+                        Bu işlem mevcut aboneliğinizi iptal edecektir. Faturalandırma döneminizin sonunda premium özelliklere erişiminizi kaybedeceksiniz.
                     </AlertDialogDescription>
                     </AlertDialogHeader>
                     <AlertDialogFooter>
-                    <AlertDialogCancel>Keep Subscription</AlertDialogCancel>
-                    <AlertDialogAction onClick={handleCancel}>Confirm Cancellation</AlertDialogAction>
+                    <AlertDialogCancel>Aboneliği Sürdür</AlertDialogCancel>
+                    <AlertDialogAction onClick={handleCancel}>İptali Onayla</AlertDialogAction>
                     </AlertDialogFooter>
                 </AlertDialogContent>
             </AlertDialog>
@@ -123,7 +123,7 @@ export function SubscriptionPlans() {
               <CardHeader>
                 <div className="flex justify-between items-center">
                   <CardTitle className="font-headline text-2xl">{plan.name}</CardTitle>
-                  {plan.popular && <Badge variant="default"><Star className="mr-2 h-4 w-4" />Most Popular</Badge>}
+                  {plan.popular && <Badge variant="default"><Star className="mr-2 h-4 w-4" />En Popüler</Badge>}
                 </div>
                 <div className="flex items-baseline gap-2">
                   <span className="text-4xl font-bold">{plan.price}</span>
@@ -144,19 +144,19 @@ export function SubscriptionPlans() {
                 <AlertDialog>
                   <AlertDialogTrigger asChild>
                     <Button onClick={() => setSelectedPlan(plan.id as Plan)} className="w-full" variant={plan.popular ? "default" : "secondary"}>
-                      Choose {plan.name}
+                      {plan.name} Planı Seç
                     </Button>
                   </AlertDialogTrigger>
                   <AlertDialogContent>
                     <AlertDialogHeader>
-                      <AlertDialogTitle>Confirm Your Subscription</AlertDialogTitle>
+                      <AlertDialogTitle>Aboneliğinizi Onaylayın</AlertDialogTitle>
                       <AlertDialogDescription>
-                        You are about to subscribe to the {selectedPlan} plan for {plans.find(p => p.id === selectedPlan)?.price}.
+                        {plans.find(p => p.id === selectedPlan)?.name} planına {plans.find(p => p.id === selectedPlan)?.price} karşılığında abone olmak üzeresiniz.
                       </AlertDialogDescription>
                     </AlertDialogHeader>
                     <AlertDialogFooter>
-                      <AlertDialogCancel>Cancel</AlertDialogCancel>
-                      <AlertDialogAction onClick={handleSubscribe}>Confirm</AlertDialogAction>
+                      <AlertDialogCancel>İptal</AlertDialogCancel>
+                      <AlertDialogAction onClick={handleSubscribe}>Onayla</AlertDialogAction>
                     </AlertDialogFooter>
                   </AlertDialogContent>
                 </AlertDialog>

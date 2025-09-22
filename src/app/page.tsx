@@ -25,9 +25,9 @@ export default function Home() {
         />
         <div className="absolute inset-0 bg-gradient-to-t from-background/80 to-transparent" />
         <div className="absolute bottom-0 left-0 p-8">
-          <h1 className="text-5xl font-bold tracking-tight text-white font-headline">Welcome to FitZenith</h1>
+          <h1 className="text-5xl font-bold tracking-tight text-white font-headline">FitZenith'e Hoş Geldiniz</h1>
           <p className="mt-4 text-lg text-white/90 max-w-2xl">
-            Your journey to peak fitness starts now. Access your personalized AI-powered plans and track your progress seamlessly.
+            Zirve kondisyonuna yolculuğunuz şimdi başlıyor. Kişiselleştirilmiş yapay zeka destekli planlarınıza erişin ve ilerlemenizi sorunsuz bir şekilde takip edin.
           </p>
         </div>
       </div>
@@ -47,13 +47,13 @@ export default function Home() {
           <CardContent className="flex-grow flex flex-col">
             <div className="flex items-center gap-4 mb-4">
               <UtensilsCrossed className="w-8 h-8 text-primary" />
-              <CardTitle className="font-headline">AI Meal Plan</CardTitle>
+              <CardTitle className="font-headline">Yapay Zeka Yemek Planı</CardTitle>
             </div>
             <p className="text-muted-foreground flex-grow mb-6">
-              Get a personalized meal plan crafted by AI to match your fitness goals and dietary needs.
+              Fitness hedeflerinize ve diyet ihtiyaçlarınıza uygun, yapay zeka tarafından hazırlanmış kişiselleştirilmiş bir yemek planı alın.
             </p>
             <Button asChild className="mt-auto w-full">
-              <Link href="/meal-plan">Generate Plan <ArrowRight className="ml-2" /></Link>
+              <Link href="/meal-plan">Plan Oluştur <ArrowRight className="ml-2" /></Link>
             </Button>
           </CardContent>
         </Card>
@@ -72,13 +72,13 @@ export default function Home() {
           <CardContent className="flex-grow flex flex-col">
             <div className="flex items-center gap-4 mb-4">
               <Dumbbell className="w-8 h-8 text-primary" />
-              <CardTitle className="font-headline">AI Workout Program</CardTitle>
+              <CardTitle className="font-headline">Yapay Zeka Antrenman Programı</CardTitle>
             </div>
             <p className="text-muted-foreground flex-grow mb-6">
-              Receive a customized workout program that adapts to your progress and available equipment.
+              İlerlemenize ve mevcut ekipmanlarınıza uyum sağlayan özelleştirilmiş bir antrenman programı alın.
             </p>
             <Button asChild className="mt-auto w-full">
-              <Link href="/workout-program">Create Program <ArrowRight className="ml-2" /></Link>
+              <Link href="/workout-program">Program Oluştur <ArrowRight className="ml-2" /></Link>
             </Button>
           </CardContent>
         </Card>
@@ -97,13 +97,13 @@ export default function Home() {
           <CardContent className="flex-grow flex flex-col">
             <div className="flex items-center gap-4 mb-4">
               <LineChart className="w-8 h-8 text-primary" />
-              <CardTitle className="font-headline">Progress Tracking</CardTitle>
+              <CardTitle className="font-headline">İlerleme Takibi</CardTitle>
             </div>
             <p className="text-muted-foreground flex-grow mb-6">
-              Monitor your weight, workout performance, and celebrate your personal bests.
+              Kilonuzu, antrenman performansınızı izleyin ve kişisel en iyilerinizi kutlayın.
             </p>
             <Button asChild className="mt-auto w-full">
-              <Link href="/progress">Track Progress <ArrowRight className="ml-2" /></Link>
+              <Link href="/progress">İlerlemeyi Takip Et <ArrowRight className="ml-2" /></Link>
             </Button>
           </CardContent>
         </Card>

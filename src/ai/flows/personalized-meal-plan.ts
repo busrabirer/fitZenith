@@ -14,26 +14,26 @@ import {z} from 'genkit';
 const MealPlanInputSchema = z.object({
   fitnessGoals: z
     .string()
-    .describe('The fitness goals of the user (e.g., weight loss, muscle gain).'),
+    .describe('Kullanıcının fitness hedefleri (örn. kilo kaybı, kas kazanımı).'),
   dietaryNeeds: z
     .string()
     .describe(
-      'The dietary needs and restrictions of the user (e.g., vegetarian, gluten-free, allergies).'
+      'Kullanıcının diyet ihtiyaçları ve kısıtlamaları (örn. vejetaryen, glutensiz, alerjiler).'
     ),
   proteinRatio: z
     .number()
-    .describe('The desired protein ratio in the meal plan (e.g., 0.3 for 30%).'),
+    .describe('Yemek planındaki istenen protein oranı (örn. %30 için 0.3).'),
   fiberRatio: z
     .number()
-    .describe('The desired fiber ratio in the meal plan (e.g., 0.1 for 10%).'),
+    .describe('Yemek planındaki istenen lif oranı (örn. %10 için 0.1).'),
   calorieIntake: z
     .number()
-    .describe('The desired calorie intake for the meal plan.'),
+    .describe('Yemek planı için istenen kalori alımı.'),
 });
 export type MealPlanInput = z.infer<typeof MealPlanInputSchema>;
 
 const MealPlanOutputSchema = z.object({
-  mealPlan: z.string().describe('The generated personalized meal plan.'),
+  mealPlan: z.string().describe('Oluşturulan kişiselleştirilmiş yemek planı.'),
 });
 export type MealPlanOutput = z.infer<typeof MealPlanOutputSchema>;
 
@@ -45,14 +45,14 @@ const prompt = ai.definePrompt({
   name: 'mealPlanPrompt',
   input: {schema: MealPlanInputSchema},
   output: {schema: MealPlanOutputSchema},
-  prompt: `You are a personal nutritionist who creates personalized meal plans based on user input.
+  prompt: `Kullanıcı girdilerine dayanarak kişiselleştirilmiş yemek planları oluşturan bir kişisel beslenme uzmanısınız.
 
-  Create a meal plan for a user with the following fitness goals: {{{fitnessGoals}}}.
-  The user has the following dietary needs and restrictions: {{{dietaryNeeds}}}.
-  The meal plan should have a protein ratio of {{{proteinRatio}}} and a fiber ratio of {{{fiberRatio}}}.
-  The meal plan should have a calorie intake of {{{calorieIntake}}}.
+  Aşağıdaki fitness hedeflerine sahip bir kullanıcı için bir yemek planı oluşturun: {{{fitnessGoals}}}.
+  Kullanıcının aşağıdaki diyet ihtiyaçları ve kısıtlamaları vardır: {{{dietaryNeeds}}}.
+  Yemek planı {{{proteinRatio}}} protein oranına ve {{{fiberRatio}}} lif oranına sahip olmalıdır.
+  Yemek planı {{{calorieIntake}}} kalori alımına sahip olmalıdır.
 
-  Return the meal plan as a string.
+  Yemek planını bir dize olarak döndürün.
   `,
 });
 

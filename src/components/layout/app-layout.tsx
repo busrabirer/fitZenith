@@ -27,11 +27,11 @@ import {
 import { Logo } from '@/components/icons';
 
 const menuItems = [
-  { href: '/', label: 'Dashboard', icon: LayoutDashboard },
-  { href: '/meal-plan', label: 'Meal Plan', icon: UtensilsCrossed },
-  { href: '/workout-program', label: 'Workout Program', icon: Dumbbell },
-  { href: '/progress', label: 'Progress', icon: LineChart },
-  { href: '/subscription', label: 'Subscription', icon: Crown },
+  { href: '/', label: 'Kontrol Paneli', icon: LayoutDashboard },
+  { href: '/meal-plan', label: 'Yemek Planı', icon: UtensilsCrossed },
+  { href: '/workout-program', label: 'Antrenman Programı', icon: Dumbbell },
+  { href: '/progress', label: 'İlerleme', icon: LineChart },
+  { href: '/subscription', label: 'Abonelik', icon: Crown },
 ];
 
 export function AppLayout({ children }: { children: React.ReactNode }) {
@@ -69,7 +69,7 @@ export function AppLayout({ children }: { children: React.ReactNode }) {
         <SidebarFooter>
           <Button variant="ghost" className="justify-start gap-2 p-2 w-full">
             <User />
-            <span className="group-data-[collapsible=icon]:hidden">My Account</span>
+            <span className="group-data-[collapsible=icon]:hidden">Hesabım</span>
           </Button>
         </SidebarFooter>
       </Sidebar>

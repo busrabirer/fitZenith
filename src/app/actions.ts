@@ -28,7 +28,7 @@ export async function generateMealPlanAction(
   if (!validatedFields.success) {
     return {
       success: false,
-      message: 'Invalid form data. Please check your inputs.',
+      message: 'Geçersiz form verileri. Lütfen girdilerinizi kontrol edin.',
     };
   }
   
@@ -36,14 +36,14 @@ export async function generateMealPlanAction(
     const mealPlan = await generateMealPlan(validatedFields.data as MealPlanInput);
     return {
       success: true,
-      message: 'Meal plan generated successfully.',
+      message: 'Yemek planı başarıyla oluşturuldu.',
       data: mealPlan,
     };
   } catch (error) {
     console.error(error);
     return {
       success: false,
-      message: 'Failed to generate meal plan. Please try again.',
+      message: 'Yemek planı oluşturulamadı. Lütfen tekrar deneyin.',
     };
   }
 }
@@ -59,7 +59,7 @@ export async function customizedWorkoutProgramAction(
   if (!validatedFields.success) {
     return {
       success: false,
-      message: 'Invalid form data. Please check your inputs.',
+      message: 'Geçersiz form verileri. Lütfen girdilerinizi kontrol edin.',
     };
   }
 
@@ -69,14 +69,14 @@ export async function customizedWorkoutProgramAction(
     );
     return {
       success: true,
-      message: 'Workout program generated successfully.',
+      message: 'Antrenman programı başarıyla oluşturuldu.',
       data: workoutProgram,
     };
   } catch (error) {
     console.error(error);
     return {
       success: false,
-      message: 'Failed to generate workout program. Please try again.',
+      message: 'Antrenman programı oluşturulamadı. Lütfen tekrar deneyin.',
     };
   }
 }

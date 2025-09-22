@@ -22,7 +22,7 @@ const ChartTooltipContent = ({ active, payload, label }: any) => {
         <div className="grid grid-cols-2 gap-2">
           <div className="flex flex-col space-y-1">
             <span className="text-[0.70rem] uppercase text-muted-foreground">
-              Date
+              Tarih
             </span>
             <span className="font-bold text-muted-foreground">
               {label}
@@ -30,7 +30,7 @@ const ChartTooltipContent = ({ active, payload, label }: any) => {
           </div>
           <div className="flex flex-col space-y-1">
             <span className="text-[0.70rem] uppercase text-muted-foreground">
-              Weight (kg)
+              Kilo (kg)
             </span>
             <span className="font-bold text-foreground">
               {payload[0].value}
@@ -72,14 +72,14 @@ export function ProgressTracker() {
   const handleAddWeight = () => {
     if (!currentWeight || isNaN(parseFloat(currentWeight))) {
       toast({
-        title: 'Invalid Input',
-        description: 'Please enter a valid weight.',
+        title: 'Geçersiz Girdi',
+        description: 'Lütfen geçerli bir kilo girin.',
         variant: 'destructive',
       });
       return;
     }
     const newEntry: WeightEntry = {
-      date: format(new Date(), 'MMM d, yyyy'),
+      date: format(new Date(), 'd MMM, yyyy'),
       weight: parseFloat(currentWeight),
     };
 
@@ -94,16 +94,16 @@ export function ProgressTracker() {
     
     setCurrentWeight('');
     toast({
-      title: 'Weight Logged!',
-      description: `Successfully logged ${newEntry.weight}kg for today.`,
+      title: 'Kilo Kaydedildi!',
+      description: `Bugün için ${newEntry.weight}kg başarıyla kaydedildi.`,
     });
   };
 
   const clearHistory = () => {
     setWeightData([]);
     toast({
-      title: 'History Cleared',
-      description: 'Your weight tracking history has been removed.',
+      title: 'Geçmiş Temizlendi',
+      description: 'Kilo takip geçmişiniz kaldırıldı.',
     });
   }
 
@@ -113,8 +113,8 @@ export function ProgressTracker() {
     <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
       <Card className="lg:col-span-2">
         <CardHeader>
-          <CardTitle>Weight Progress</CardTitle>
-          <CardDescription>Track your weight changes over time.</CardDescription>
+          <CardTitle>Kilo İlerlemesi</CardTitle>
+          <CardDescription>Zaman içindeki kilo değişikliklerinizi takip edin.</CardDescription>
         </CardHeader>
         <CardContent>
           {weightData.length > 1 ? (
@@ -130,8 +130,8 @@ export function ProgressTracker() {
           ) : (
             <div className="h-[300px] flex flex-col items-center justify-center text-center bg-muted/50 rounded-lg">
                 <TrendingUp className="w-12 h-12 text-muted-foreground mb-4" />
-              <p className="text-muted-foreground">Not enough data to display a chart.</p>
-              <p className="text-sm text-muted-foreground">Log your weight for at least two different days to see your progress.</p>
+              <p className="text-muted-foreground">Grafik görüntülemek için yeterli veri yok.</p>
+              <p className="text-sm text-muted-foreground">İlerlemenizi görmek için en az iki farklı güne ait kilonuzu kaydedin.</p>
             </div>
           )}
         </CardContent>
@@ -139,26 +139,26 @@ export function ProgressTracker() {
 
       <Card>
         <CardHeader>
-          <CardTitle>Log Today's Weight</CardTitle>
-          <CardDescription>Enter your current weight in kilograms.</CardDescription>
+          <CardTitle>Bugünkü Kilonuzu Kaydedin</CardTitle>
+          <CardDescription>Mevcut kilonuzu kilogram cinsinden girin.</CardDescription>
         </CardHeader>
         <CardContent className="space-y-4">
           <div className="space-y-2">
-            <Label htmlFor="weight">Weight (kg)</Label>
+            <Label htmlFor="weight">Kilo (kg)</Label>
             <Input
               id="weight"
               type="number"
               value={currentWeight}
               onChange={(e) => setCurrentWeight(e.target.value)}
-              placeholder="e.g., 75.5"
+              placeholder="ör. 75.5"
             />
           </div>
           <Button onClick={handleAddWeight} className="w-full">
-            Log Weight
+            Kilo Kaydet
           </Button>
           {weightData.length > 0 && (
             <Button onClick={clearHistory} variant="destructive" className="w-full">
-              <Trash2 className="mr-2 h-4 w-4" /> Clear History
+              <Trash2 className="mr-2 h-4 w-4" /> Geçmişi Temizle
             </Button>
           )}
         </CardContent>

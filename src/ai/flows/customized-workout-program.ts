@@ -13,24 +13,24 @@ import {z} from 'genkit';
 const CustomizedWorkoutProgramInputSchema = z.object({
   fitnessLevel: z
     .enum(['beginner', 'intermediate', 'advanced'])
-    .describe('The fitness level of the user.'),
+    .describe('Kullanıcının fitness seviyesi.'),
   goals: z
     .string()
-    .describe('The fitness goals of the user, e.g., weight loss, muscle gain, general fitness.'),
+    .describe('Kullanıcının fitness hedefleri, örn. kilo kaybı, kas kazanımı, genel zindelik.'),
   progress: z
     .string()
     .optional()
-    .describe('The progress of the user, e.g., weight lifted, reps completed.'),
+    .describe('Kullanıcının ilerlemesi, örn. kaldırılan ağırlık, tamamlanan tekrar sayısı.'),
   equipment: z
     .string()
-    .describe('The equipment available to the user.'),
+    .describe('Kullanıcının kullanabileceği ekipmanlar.'),
 });
 export type CustomizedWorkoutProgramInput = z.infer<
   typeof CustomizedWorkoutProgramInputSchema
 >;
 
 const CustomizedWorkoutProgramOutputSchema = z.object({
-  workoutProgram: z.string().describe('The customized workout program.'),
+  workoutProgram: z.string().describe('Kişiselleştirilmiş antrenman programı.'),
 });
 export type CustomizedWorkoutProgramOutput = z.infer<
   typeof CustomizedWorkoutProgramOutputSchema
@@ -46,14 +46,14 @@ const prompt = ai.definePrompt({
   name: 'customizedWorkoutProgramPrompt',
   input: {schema: CustomizedWorkoutProgramInputSchema},
   output: {schema: CustomizedWorkoutProgramOutputSchema},
-  prompt: `You are a personal trainer who creates customized workout programs based on the user's fitness level, goals, progress, and available equipment.
+  prompt: `Kullanıcının fitness seviyesine, hedeflerine, ilerlemesine ve mevcut ekipmanlarına göre kişiselleştirilmiş antrenman programları oluşturan bir kişisel antrenörsünüz.
 
-Fitness Level: {{{fitnessLevel}}}
-Goals: {{{goals}}}
-Progress: {{{progress}}}
-Equipment: {{{equipment}}}
+Fitness Seviyesi: {{{fitnessLevel}}}
+Hedefler: {{{goals}}}
+İlerleme: {{{progress}}}
+Ekipman: {{{equipment}}}
 
-Create a workout program tailored to the user. The workout program should include exercises, sets, reps, and rest times. Be specific, giving detailed instructions. Take all the available data points into consideration. Make sure to tell them how often to repeat the program.
+Kullanıcıya özel bir antrenman programı oluşturun. Antrenman programı egzersizler, setler, tekrarlar ve dinlenme sürelerini içermelidir. Ayrıntılı talimatlar vererek spesifik olun. Mevcut tüm veri noktalarını dikkate alın. Programı ne sıklıkla tekrarlamaları gerektiğini belirttiğinizden emin olun.
 `,
 });
 

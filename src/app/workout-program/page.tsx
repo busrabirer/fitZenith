@@ -13,10 +13,10 @@ export default function WorkoutProgramPage() {
         <div className="lg:w-1/2">
           <div className="flex items-center gap-4 mb-4">
             <Dumbbell className="w-10 h-10 text-primary" />
-            <h1 className="text-4xl font-bold font-headline">AI Customized Workout</h1>
+            <h1 className="text-4xl font-bold font-headline">Yapay Zeka Özelleştirilmiş Antrenman</h1>
           </div>
           <p className="text-lg text-muted-foreground mb-6">
-            Unleash your potential with a workout program that evolves with you. Our AI personal trainer designs effective routines based on your fitness level, goals, and available equipment, ensuring you always stay challenged.
+            Sizinle birlikte gelişen bir antrenman programıyla potansiyelinizi açığa çıkarın. Yapay zeka kişisel antrenörümüz, fitness seviyenize, hedeflerinize ve mevcut ekipmanlarınıza göre etkili rutinler tasarlar ve her zaman zorlanmanızı sağlar.
           </p>
           <Image
             src={pageImage.imageUrl}
@@ -30,8 +30,8 @@ export default function WorkoutProgramPage() {
         <div className="lg:w-1/2">
           <Card>
             <CardHeader>
-              <CardTitle>Create Your Workout Program</CardTitle>
-              <CardDescription>Fill in your details to get a tailored plan.</CardDescription>
+              <CardTitle>Antrenman Programınızı Oluşturun</CardTitle>
+              <CardDescription>Size özel bir plan almak için bilgilerinizi doldurun.</CardDescription>
             </CardHeader>
             <CardContent>
               <WorkoutProgramForm />

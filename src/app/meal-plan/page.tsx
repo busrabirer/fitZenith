@@ -13,10 +13,10 @@ export default function MealPlanPage() {
         <div className="lg:w-1/2">
           <div className="flex items-center gap-4 mb-4">
             <UtensilsCrossed className="w-10 h-10 text-primary" />
-            <h1 className="text-4xl font-bold font-headline">AI Personalized Meal Plan</h1>
+            <h1 className="text-4xl font-bold font-headline">Yapay Zeka Kişiselleştirilmiş Yemek Planı</h1>
           </div>
           <p className="text-lg text-muted-foreground mb-6">
-            Fuel your body for success. Our AI nutritionist will craft a delicious and effective meal plan tailored to your unique goals, preferences, and dietary needs. Just fill out the form, and let science do the rest.
+            Vücudunuzu başarı için besleyin. Yapay zeka beslenme uzmanımız, benzersiz hedeflerinize, tercihlerinize ve diyet ihtiyaçlarınıza göre lezzetli ve etkili bir yemek planı hazırlayacaktır. Sadece formu doldurun ve gerisini bilime bırakın.
           </p>
           <Image
             src={pageImage.imageUrl}
@@ -30,8 +30,8 @@ export default function MealPlanPage() {
         <div className="lg:w-1/2">
           <Card>
             <CardHeader>
-              <CardTitle>Create Your Meal Plan</CardTitle>
-              <CardDescription>Provide your details below to generate a new plan.</CardDescription>
+              <CardTitle>Yemek Planınızı Oluşturun</CardTitle>
+              <CardDescription>Yeni bir plan oluşturmak için aşağıya bilgilerinizi girin.</CardDescription>
             </CardHeader>
             <CardContent>
               <MealPlanForm />
