@@ -3,45 +3,45 @@
   "placeholderImages": [
     {
       "id": "dashboard-hero",
-      "description": "Athlete getting ready for a workout in a modern gym.",
-      "imageUrl": "https://picsum.photos/seed/fitzenith1/1200/800",
-      "imageHint": "gym workout"
+      "description": "Modern bir spor salonunda egzersize hazırlanan bir sporcu.",
+      "imageUrl": "https://picsum.photos/seed/fitnessgym/1200/800",
+      "imageHint": "fitness gym"
     },
     {
       "id": "meal-card",
-      "description": "A healthy and colorful balanced meal in a bowl.",
-      "imageUrl": "https://picsum.photos/seed/fitzenith2/600/400",
-      "imageHint": "healthy food"
+      "description": "Bir kasede sağlıklı ve renkli dengeli bir yemek.",
+      "imageUrl": "https://picsum.photos/seed/healthymeal/600/400",
+      "imageHint": "healthy meal"
     },
     {
       "id": "workout-card",
-      "description": "Person lifting weights with determination.",
-      "imageUrl": "https://picsum.photos/seed/fitzenith3/600/400",
+      "description": "Kararlılıkla ağırlık kaldıran bir kişi.",
+      "imageUrl": "https://picsum.photos/seed/weightlifting/600/400",
       "imageHint": "weight lifting"
     },
     {
       "id": "progress-card",
-      "description": "A person looking at a fitness tracking app on their phone.",
-      "imageUrl": "https://picsum.photos/seed/fitzenith4/600/400",
+      "description": "Telefonundaki bir fitness takip uygulamasına bakan bir kişi.",
+      "imageUrl": "https://picsum.photos/seed/fitnesstrack/600/400",
       "imageHint": "fitness tracking"
     },
     {
       "id": "meal-plan-page",
-      "description": "Overhead view of various healthy meal prep containers.",
-      "imageUrl": "https://picsum.photos/seed/fitzenith5/800/600",
+      "description": "Çeşitli sağlıklı yemek hazırlama kaplarının üstten görünümü.",
+      "imageUrl": "https://picsum.photos/seed/mealprep/800/600",
       "imageHint": "meal prep"
     },
     {
       "id": "workout-page",
-      "description": "A dynamic shot of someone running on a treadmill.",
-      "imageUrl": "https://picsum.photos/seed/fitzenith6/800/600",
-      "imageHint": "cardio workout"
+      "description": "Koşu bandında koşan birinin dinamik bir çekimi.",
+      "imageUrl": "https://picsum.photos/seed/treadmill/800/600",
+      "imageHint": "cardio running"
     },
     {
       "id": "subscription-page",
-      "description": "A person using a credit card with a phone, symbolizing a subscription payment.",
-      "imageUrl": "https://picsum.photos/seed/fitzenith7/800/600",
-      "imageHint": "online payment"
+      "description": "Abonelik ödemesini simgeleyen, telefonuyla kredi kartı kullanan bir kişi.",
+      "imageUrl": "https://picsum.photos/seed/premiumfitness/1200/600",
+      "imageHint": "fitness journey"
     }
   ]
 }
