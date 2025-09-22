@@ -1,3 +1,47 @@
+
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "dashboard-hero",
+      "description": "Athlete getting ready for a workout in a modern gym.",
+      "imageUrl": "https://picsum.photos/seed/fitzenith1/1200/800",
+      "imageHint": "gym workout"
+    },
+    {
+      "id": "meal-card",
+      "description": "A healthy and colorful balanced meal in a bowl.",
+      "imageUrl": "https://picsum.photos/seed/fitzenith2/600/400",
+      "imageHint": "healthy food"
+    },
+    {
+      "id": "workout-card",
+      "description": "Person lifting weights with determination.",
+      "imageUrl": "https://picsum.photos/seed/fitzenith3/600/400",
+      "imageHint": "weight lifting"
+    },
+    {
+      "id": "progress-card",
+      "description": "A person looking at a fitness tracking app on their phone.",
+      "imageUrl": "https://picsum.photos/seed/fitzenith4/600/400",
+      "imageHint": "fitness tracking"
+    },
+    {
+      "id": "meal-plan-page",
+      "description": "Overhead view of various healthy meal prep containers.",
+      "imageUrl": "https://picsum.photos/seed/fitzenith5/800/600",
+      "imageHint": "meal prep"
+    },
+    {
+      "id": "workout-page",
+      "description": "A dynamic shot of someone running on a treadmill.",
+      "imageUrl": "https://picsum.photos/seed/fitzenith6/800/600",
+      "imageHint": "cardio workout"
+    },
+    {
+      "id": "subscription-page",
+      "description": "A person using a credit card with a phone, symbolizing a subscription payment.",
+      "imageUrl": "https://picsum.photos/seed/fitzenith7/800/600",
+      "imageHint": "online payment"
+    }
+  ]
 }
